@@ -1,0 +1,18 @@
+name: Problem with the app
+description: Something doesn't work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Please don't include personal details (A-number, case number, address). In the app: Settings → About → Copy details, then paste below."
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: What did you do, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: App details
+      description: Paste from Settings → About → Copy details.
+      render: text
