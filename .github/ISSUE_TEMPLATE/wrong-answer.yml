@@ -1,0 +1,19 @@
+name: Wrong or outdated answer
+description: A question, answer or official's name looks wrong
+labels: [content]
+body:
+  - type: input
+    attributes:
+      label: Question
+      description: "Question number or text, for example: 23. Who is one of your state's U.S. senators now?"
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Your state or territory (if the question depends on it)
+  - type: textarea
+    attributes:
+      label: What's wrong?
+      description: "If possible, link the official source (uscis.gov, senate.gov, house.gov, usa.gov)."
+    validations:
+      required: true
